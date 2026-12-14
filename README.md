@@ -253,6 +253,8 @@ How it's put together:
 Bug reports, catalog additions and pull requests are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md). For security
 issues, please follow [SECURITY.md](SECURITY.md) instead of opening a public issue.
 
+What PlayMode stores on your PC and what it sends over the internet is described in [PRIVACY.md](PRIVACY.md).
+
 ## License
 
 [MIT](LICENSE)
