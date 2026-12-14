@@ -55,11 +55,12 @@ You need Windows 10 (version 2004 or later) or Windows 11 on x64, and the
 [.NET 10 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/10.0). The installer tells you if it's
 missing, and winget installs it for you.
 
-- **Installer** (recommended): download `PlayMode-<version>-setup-x64.exe` from the
+- **winget** (recommended): `winget install ralphk-86.PlayMode`. It also installs the .NET Desktop Runtime if it's
+  missing, and `winget upgrade ralphk-86.PlayMode` updates it.
+- **Installer**: download `PlayMode-<version>-setup-x64.exe` from the
   [latest release](https://github.com/ralphk-86/PlayMode/releases/latest) and run it. It installs for your account
   only, so it doesn't need admin rights, and puts PlayMode in `%LOCALAPPDATA%\Programs\PlayMode` with a Start menu
   entry. You can choose whether it starts with Windows and whether `playmodectl` goes on your PATH.
-- **winget** (once the package has been approved): `winget install ralphk-86.PlayMode`
 - **Portable zip**: unzip `PlayMode-<version>-win-x64.zip` anywhere and run `PlayMode.exe`.
 - **From source**: see [Building from source](#building-from-source).
 
@@ -214,7 +215,7 @@ build it yourself.
 - [x] Tray app and service control without a UAC prompt each time
 - [x] Settings window: pick apps from what's running and installed, with a catalog of known apps; profiles
 - [x] Installer and GitHub releases
-- [ ] winget package
+- [x] winget package
 - [ ] Global hotkey, auto-switch when a game starts
 - [ ] Code-signed releases
 
